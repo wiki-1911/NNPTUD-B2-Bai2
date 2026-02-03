@@ -1,0 +1,95 @@
+{
+  "$schema": "./node_modules/json-server/schema.json",
+  "posts": [
+    {
+      "id": "2",
+      "title": "another title",
+      "views": 200,
+      "isDeleted": true
+    },
+    {
+      "id": "3",
+      "title": "another title",
+      "views": 300,
+      "isDeleted": false
+    },
+    {
+      "title": "chu tu",
+      "views": "999",
+      "id": "4",
+      "isDeleted": false
+    },
+    {
+      "title": "hgeheeh",
+      "views": "100",
+      "id": "5",
+      "isDeleted": false
+    },
+    {
+      "id": "6",
+      "title": "kem10",
+      "views": "90",
+      "isDeleted": false
+    },
+    {
+      "id": "7",
+      "title": "nghiep",
+      "views": "900",
+      "isDeleted": false
+    },
+    {
+      "id": "8",
+      "title": "Hello World",
+      "views": "2000",
+      "isDeleted": true
+    },
+    {
+      "isDeleted": true,
+      "title": "Hello World",
+      "views": "2000",
+      "id": "9"
+    },
+    {
+      "id": "10",
+      "title": "ABC",
+      "views": "12",
+      "isDeleted": false
+    },
+    {
+      "id": "11",
+      "title": "Dem qua em toet lam",
+      "views": "200000",
+      "isDeleted": false
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "text": "Dem qua em toet lam",
+      "postId": "1"
+    },
+    {
+      "id": "2",
+      "text": "Hello World",
+      "postId": "2"
+    },
+    {
+      "id": "3",
+      "text": "Dem qua em toet lam",
+      "postId": "11"
+    },
+    {
+      "id": "4",
+      "text": "123",
+      "postId": "11"
+    },
+    {
+      "id": "5",
+      "text": "ABC",
+      "postId": "5"
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="main.js"></script>
+</head>
+
+<body>
+
+<h2>POSTS</h2>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Title</th>
+            <th>Views</th>
+            <th>Action</th>
+            <th>Comments</th>
+        </tr>
+    </thead>
+    <tbody id="table-body"></tbody>
+</table>
+
+<h3>Form Post</h3>
+<input placeholder="ID" id="id_txt"/>
+<input placeholder="Title" id="title_txt"/>
+<input placeholder="Views" id="view_txt"/>
+<input type="submit" value="Save Post" onclick="Save()"/>
+
+<hr/>
+
+<!-- KHU VỰC COMMENT CỦA 1 POST -->
+<div id="comment-section" style="display:none;">
+    <h2>Comments của Post <span id="currentPost"></span></h2>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Comment ID</th>
+                <th>Text</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="comment-body"></tbody>
+    </table>
+
+    <h3>Thêm / Sửa Comment</h3>
+    <input placeholder="Comment ID (để trống = tự tăng)" id="c_id"/>
+    <input placeholder="Text" id="c_text"/>
+    <button onclick="SaveComment()">Save Comment</button>
+</div>
+
+</body>
+
